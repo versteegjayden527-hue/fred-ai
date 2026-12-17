@@ -1,0 +1,6 @@
+Validatie:
+- Node syntaxcontrole van studio.js, project.js, github.js, server.js en achtergrondmodule.
+- ZIP-generator met twee bestanden gecontroleerd met unzip -t.
+- Padvalidatie, samenvoegen van projectupdates, gewone tekst zonder code, relatief pad getest.
+- Echte Puter-verbinding en Render-deploy niet getest.
+- Browserpreview niet live getest (lokale Chromium installatie mist executable).
